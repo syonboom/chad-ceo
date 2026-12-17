@@ -1,0 +1,14 @@
+{
+  "name": "chad-ceo",
+  "version": "1.0.0",
+  "description": "Turn Claude Code from a polite assistant into a ruthless, benchmark-driven engineering manager.",
+  "author": {
+    "name": "syonboom",
+    "url": "https://github.com/syonboom"
+  },
+  "repository": "https://github.com/syonboom/chad-ceo",
+  "license": "MIT",
+  "skills": [
+    "skills/chad-ceo"
+  ]
+}
